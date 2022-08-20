@@ -5,31 +5,4 @@
 (in your programming language of choice, not connected to tasks 1-2):
 
 === {counter:A}. Out of 3 customer first names Juan Diego Luis 3 separate fields;
-#include <iostream>
-#include <cstring>
-
-int main () {
-    
-    int i,j,k;
-    char string_fullName[] = "Juan Diego Luis";
-    char array_name[3][6];
-    char space[' '];
-
-    for(i = 0; i < strlen(string_fullName); i++) {
-        for(k = 0; k < 3; k++){
-            for(j = 0; j < 6; j++){
-                array_name[k][j]=string_fullName[i];
-                if(string_fullName[i] == ' ') {
-                    while(string_fullName[i+1] == ' ') {
-                        i++;
-                    }
-                }
-            }
-            j=0;
-            k++;
-        }
-    }
-    return 0;   
-}
-
 === {counter:A}. Out of date, time field (2022-04-01 12:05:42) 2 fields in UTC-5 format: date dd.mm.yyyy and time in format: hh:mm:ss 
