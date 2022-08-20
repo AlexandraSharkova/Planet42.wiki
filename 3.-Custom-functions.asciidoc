@@ -5,8 +5,7 @@
 (in your programming language of choice, not connected to tasks 1-2):
 
 === {counter:A}. Out of 3 customer first names Juan Diego Luis 3 separate fields;
-+
-#include <iostream>
++#include <iostream>
 #include <cstring>
 
 int main () {
@@ -31,7 +30,6 @@ int main () {
         }
     }
     return 0;   
-}
-+
+}+
 
 === {counter:A}. Out of date, time field (2022-04-01 12:05:42) 2 fields in UTC-5 format: date dd.mm.yyyy and time in format: hh:mm:ss 
